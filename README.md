@@ -148,7 +148,6 @@ $$
 | wardsPlacedDiff15 | 와드 설치 격차 | WARD_PLACED | | | ✓ | ✓ |
 | wardsKilledDiff15 | 와드 제거 격차 | WARD_KILL | | | ✓ | ✓ |
 
-피처 추출 코드는 수업에서 제공된 `data_process_sample.py`를 변형한 [`data_process.py`](data_process.py)이다. 라인 구분에는 `teamPosition`을 사용했는데, `lane`, `role`, `individualPosition`과 달리 다섯 역할이 중복 없이 구분되기 때문이다.
 
 ---
 
